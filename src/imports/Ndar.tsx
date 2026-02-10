@@ -1,9 +1,9 @@
 import svgPaths from "./svg-pnhglvxitb";
-import imgImageLabTeam from "figma:asset/3767c87a67c890b8c854a633331321e407853206.png";
-import imgImageScientistWorking from "figma:asset/c32bf9860538de30a9e999560320a1694440d14e.png";
-import imgImageLabEquipment from "figma:asset/2e409f1234805eb507405fca2cf78988afe4fdfc.png";
-import imgImageScientistFocus from "figma:asset/fd43368c3ecc753f3acde4accb912b90810cc32d.png";
-import imgImageBackground from "figma:asset/c605643334866ce915bb0012eb5f07ff8fff744a.png";
+import imgImageLabTeam from "../assets/3767c87a67c890b8c854a633331321e407853206.png";
+import imgImageScientistWorking from "../assets/c32bf9860538de30a9e999560320a1694440d14e.png";
+import imgImageLabEquipment from "../assets/2e409f1234805eb507405fca2cf78988afe4fdfc.png";
+import imgImageScientistFocus from "../assets/fd43368c3ecc753f3acde4accb912b90810cc32d.png";
+import imgImageBackground from "../assets/c605643334866ce915bb0012eb5f07ff8fff744a.png";
 
 function ImageAbstractBiology() {
   return (
