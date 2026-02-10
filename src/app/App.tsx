@@ -1,7 +1,8 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import ScrollToTop from './components/ScrollToTop';
 import { AnimatePresence } from 'motion/react';
-import { Home, Contact } from './pages/Pages'; // Keep Home and Contact from Pages.tsx
+import { Home, Contact } from './pages/Pages';
 import { TechnologyPage } from './pages/TechnologyPage';
 import { CompanyPage } from './pages/CompanyPage';
 import { CareersPage } from './pages/CareersPage';
@@ -25,6 +26,7 @@ function AnimatedRoutes() {
 export default function App() {
   return (
     <Router>
+      <ScrollToTop />
       <div className="w-full bg-white font-sans antialiased">
         <AnimatedRoutes />
       </div>
